@@ -11,7 +11,7 @@ variable "environment" {
 
 
 variable "zone_id" {
-  default = "Z085791330I8CIISUA59O"
+  default = "Z09231711CY0BRUDQ6L4D"
 
 }
 

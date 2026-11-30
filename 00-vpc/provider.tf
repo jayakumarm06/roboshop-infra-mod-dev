@@ -6,7 +6,7 @@ terraform {
     }
   }
   backend "s3" {
-    bucket       = "remote-tf-file-dev1"
+    bucket       = "remote-tf-file-dev"
     key          = "vpc.tfstate"
     region       = "us-east-1"
     encrypt      = true
