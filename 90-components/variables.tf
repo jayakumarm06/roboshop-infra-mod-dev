@@ -31,10 +31,10 @@ variable "components" {
       app_version   = "v4"
     }
 
-    user = {
-      rule_priority = 20
-      app_version   = "v4"
-    }
+    # user = {
+    #   rule_priority = 20
+    #   app_version   = "v4"
+    # }
     # cart = {
     #   rule_priority = 30
     #   app_version   = "v4"
